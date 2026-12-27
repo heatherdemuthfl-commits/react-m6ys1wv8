@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from "react";
 
-const STAGES = ["New Lead","Contacted","Showing","Listing","Active Listing","Offer Made","Under Contract","Inspection","Appraisal","Financing Contingency","Clear to Close","Closed - Cap Year","Closed - Current Year","Closed","Lost"];
+const STAGES = ["New Lead","Contacted","Appointment Set","Showing","Listing","Active Listing","Offer Made","Under Contract","Inspection","Appraisal","Financing Contingency","Clear to Close","Closed - Cap Year","Closed - Current Year","Closed","Lost"];
 const STAGE_COLORS = {
-  "New Lead":"#3b82f6","Contacted":"#8b5cf6","Showing":"#f59e0b","Listing":"#ec4899","Active Listing":"#14b8a6",
+  "New Lead":"#3b82f6","Contacted":"#8b5cf6","Appointment Set":"#6366f1","Showing":"#f59e0b","Listing":"#ec4899","Active Listing":"#14b8a6",
   "Offer Made":"#ef4444","Under Contract":"#10b981","Inspection":"#f97316","Appraisal":"#eab308","Financing Contingency":"#06b6d4","Clear to Close":"#8b5cf6","Closed - Cap Year":"#059669","Closed - Current Year":"#10b981","Closed":"#334155","Lost":"#475569",
 };
 const LEAD_TYPES = ["Buyer","Seller","Buyer & Seller"];
